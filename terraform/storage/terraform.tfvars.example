@@ -1,0 +1,25 @@
+# Terraform Variables for Storage Account
+# Copy this to terraform.tfvars and customize for your environment
+
+resource_group_name      = "rg-storage-tf"
+location                 = "eastus"
+storage_account_name     = "stprodtf001"
+account_tier             = "Standard"
+account_replication_type = "LRS"
+account_kind             = "StorageV2"
+access_tier              = "Hot"
+enable_https_traffic_only = true
+min_tls_version          = "TLS1_2"
+allow_blob_public_access = false
+is_hns_enabled           = false
+container_name           = "app-data"
+container_access_type    = "private"
+enable_versioning        = true
+delete_retention_days    = 7
+
+tags = {
+  Environment = "Production"
+  Project     = "DataStorage"
+  CostCenter  = "IT"
+  ManagedBy   = "Terraform"
+}

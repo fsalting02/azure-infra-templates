@@ -1,0 +1,23 @@
+# Terraform Variables for Linux VM
+# Copy this to terraform.tfvars and customize for your environment
+
+resource_group_name       = "rg-compute-tf"
+location                  = "eastus"
+vm_name                   = "vm-linux-01"
+vm_size                   = "Standard_B2s"
+admin_username            = "azureuser"
+ssh_public_key            = "ssh-rsa YOUR_PUBLIC_KEY_HERE"
+ubuntu_version            = "22.04-LTS"
+vnet_name                 = "vnet-main"
+subnet_name               = "subnet-web"
+vnet_resource_group_name  = "rg-networking-tf"
+enable_auto_shutdown      = true
+auto_shutdown_time        = "1900"
+auto_shutdown_timezone    = "UTC"
+
+tags = {
+  Environment = "Development"
+  Project     = "ComputeInfra"
+  CostCenter  = "IT"
+  ManagedBy   = "Terraform"
+}

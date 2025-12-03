@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "storageAccountName": {
+      "value": "stprod001"
+    },
+    "location": {
+      "value": "eastus"
+    },
+    "skuName": {
+      "value": "Standard_LRS"
+    },
+    "kind": {
+      "value": "StorageV2"
+    },
+    "accessTier": {
+      "value": "Hot"
+    },
+    "allowBlobPublicAccess": {
+      "value": false
+    },
+    "supportsHttpsTrafficOnly": {
+      "value": true
+    },
+    "minimumTlsVersion": {
+      "value": "TLS1_2"
+    },
+    "isHnsEnabled": {
+      "value": false
+    },
+    "containerName": {
+      "value": "app-data"
+    },
+    "containerPublicAccess": {
+      "value": "None"
+    },
+    "tags": {
+      "value": {
+        "Environment": "Production",
+        "Project": "DataStorage",
+        "CostCenter": "IT",
+        "ManagedBy": "Bicep"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Terraform Variables for Virtual Network
+# Copy this to terraform.tfvars and customize for your environment
+
+resource_group_name = "rg-networking-tf"
+location            = "eastus"
+vnet_name           = "vnet-production"
+address_space       = ["10.0.0.0/16"]
+subnet_web_name     = "subnet-web"
+subnet_web_prefix   = "10.0.1.0/24"
+subnet_app_name     = "subnet-app"
+subnet_app_prefix   = "10.0.2.0/24"
+
+tags = {
+  Environment = "Production"
+  Project     = "WebApplication"
+  CostCenter  = "IT"
+  ManagedBy   = "Terraform"
+}
